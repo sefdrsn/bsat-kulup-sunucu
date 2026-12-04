@@ -1,0 +1,2 @@
+drwxrwxr-x 2 sefa_dursun kulup 4096 Dec  4 11:54 /srv/kulup
+kulup:x:1001:sefa_dursun
